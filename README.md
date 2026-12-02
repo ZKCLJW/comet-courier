@@ -38,3 +38,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # build the hand-in
 
 Screenshots in `screenshots/` are fixed scenes of the real game staged by
 `game/src/shots.js` through an autopilot (`?shot=` URLs listed in `shots.json`).
+
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/ZKCLJW/comet-courier/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/ZKCLJW/comet-courier/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
