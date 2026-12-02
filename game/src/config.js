@@ -11,8 +11,8 @@ export const SHIP = {
   radius: 17,
   speed: 430,
   accel: 2600,
-  fireInterval: 0.16,
-  fireIntervalFast: 0.105,
+  fireInterval: 0.13,
+  fireIntervalFast: 0.085,
   invulnerable: 1.6,
   startX: 170,
 };
@@ -40,8 +40,8 @@ export const CORE = {
   drift: 120,
   points: 50,
   // A core dropped by a kill fades after this long; haulers always drop one.
-  life: 6,
-  dropChance: 0.34,
+  life: 7,
+  dropChance: 0.45,
 };
 
 export const COMBO = { window: 2.2, max: 5, nearMiss: 6, nearMissDist: 46 };
